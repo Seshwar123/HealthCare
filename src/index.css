@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply antialiased font-sans transition-colors duration-300;
+  }
+  
+  html.dark, body.dark {
+    color-scheme: dark;
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+  }
+
+  html.dark main, html.dark aside, html.dark header {
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+  }
+
+  html.dark .bg-white {
+    background-color: #1e293b !important;
+    color: #f8fafc !important;
+    border-color: #334155 !important;
+  }
+
+  html.dark .bg-slate-50 {
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+  }
+
+  html.dark .text-slate-900, html.dark .text-slate-800, html.dark .text-slate-700 {
+    color: #f8fafc !important;
+  }
+
+  html.dark .text-slate-500, html.dark .text-slate-600 {
+    color: #94a3b8 !important;
+  }
+
+  html.dark table th {
+    background-color: #0f172a !important;
+    color: #94a3b8 !important;
+  }
+}
